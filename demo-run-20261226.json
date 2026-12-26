@@ -1,0 +1,4 @@
+Sentry tracing: OFF (no SENTRY_DSN)
+sentry-challenge             verdict=GO          risk= 15 attempts=1 tokens=   383 wall=1.2s
+ai-training-blocked          verdict=NO-GO       risk= 80 attempts=1 tokens=   341 wall=1.25s
+exchange-story-long-rules    verdict=GO          risk= 10 attempts=1 tokens=  1441 wall=1.47s
